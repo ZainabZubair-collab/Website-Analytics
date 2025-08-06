@@ -23,12 +23,13 @@ Visualizes sessions, pageviews, and conversions over time. Daily and monthly tre
 
 By understanding traffic behavior and user engagement patterns, businesses can make informed decisions to enhance their online presence and achieve measurable results.
 
-<img width="1371" height="742" alt="Introduction" src="https://github.com/user-attachments/assets/ad45ca10-4fcb-4a29-87f1-1fc6a02e078d" />
+<img width="1377" height="745" alt="Introduction" src="https://github.com/user-attachments/assets/27e0bb27-d294-4027-8678-12d3b2353c55" />
 
-<img width="1373" height="740" alt="Session   Pageviews" src="https://github.com/user-attachments/assets/5ef97972-1a1d-450d-9548-29d810ba404c" />
+<img width="1368" height="737" alt="Session   Pageviews" src="https://github.com/user-attachments/assets/50b76924-2cc4-47f2-a6c2-9243c787e6a8" />
 
-<img width="1370" height="745" alt="Duration" src="https://github.com/user-attachments/assets/929bf4b6-2b4e-4ae9-b461-4b3c36de7f56" />
+<img width="1370" height="738" alt="Duration" src="https://github.com/user-attachments/assets/0ff9a084-7af0-487a-9dc2-effc08b06870" />
 
-<img width="1369" height="738" alt="Bounce   Conversion Rate" src="https://github.com/user-attachments/assets/67dbcf39-c2a5-461c-acee-148f9d0ba79c" />
+<img width="1371" height="741" alt="Bounce   Conversion Rate" src="https://github.com/user-attachments/assets/78bad3d4-27d7-410f-a1e5-7c5b666f6b11" />
 
-<img width="1378" height="745" alt="Conclusion   Recommendation" src="https://github.com/user-attachments/assets/d5cf7614-cfb8-418d-9014-c9117b7b0224" />
+<img width="1367" height="741" alt="Conclusion   Recommendation" src="https://github.com/user-attachments/assets/a049135e-0c14-4c68-a994-b37d3fc83634" />
+
