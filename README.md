@@ -5,16 +5,20 @@ This project analyzes website performance metrics including sessions, traffic so
 **Key Features:**
 
 **1. Traffic Source Comparison**
+
 This feature breaks down user sessions by traffic channels like Organic, Social, Referral, Direct and Paid. It helps identify which sources bring in the most visitors and conversions. You can quickly spot high-performing and underperforming traffic sources.
 
 **2. Bounce Rate & Conversion Rate Analysis**
+
 Analyzes bounce rates to assess how well users engage after landing on the site. 
 Conversion rates are tracked by channel and day, helping measure how effectively traffic is turning into desired actions.
 
 **3. Session Duration and Engagement Tracking**
+
 Tracks how long users stay on the website and how much content they view. It provides insights into user behavior and content effectiveness, helping to understand whether visitors find value in the site.
 
 **4. Day-Wise and Monthly Performance Trends**
+
 Visualizes sessions, pageviews, and conversions over time. Daily and monthly trends reveal peak days, seasonal variations, and growth or decline, making it easier to plan marketing activities.
 
 By understanding traffic behavior and user engagement patterns, businesses can make informed decisions to enhance their online presence and achieve measurable results.
